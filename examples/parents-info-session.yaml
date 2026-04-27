@@ -1,0 +1,121 @@
+meta:
+  title: Epoch塾
+  subtitle: 保護者向け説明会
+  date: 2026-05-15
+  slug: parents-info-session
+
+slides:
+  - type: cover
+    title: Epoch塾
+    subtitle: 最初のEpochを、ここで刻む。
+    date: 2026-05-15
+
+  - type: sectionDivider
+    section: 001 Why Epoch
+    number: "01"
+    title: なぜEpoch塾か
+    caption: 合格をゴールにしない、総合型選抜の専門塾
+
+  - type: twoColumn
+    section: 001 Why Epoch
+    title: 一般入試と総合型選抜の違い
+    left:
+      heading: 一般入試
+      body: |
+        既存の枠で点を取る競技。
+        与えられた問題に正解を当てに行く力を測る。
+    right:
+      heading: 総合型選抜
+      body: |
+        自分自身を定義する行為。
+        「何者で、何を世界に問うのか」を
+        言葉にする力を試される。
+
+  - type: bullets
+    section: 002 Strength
+    title: Epoch塾の強み
+    items:
+      - headline: 慶應SFC合格率100%
+        detail: これまで4名の受験生をサポート、全員がSFCに合格。
+      - headline: 講師は現役SFC合格者
+        detail: 「中の人」だからこそ伝えられる内部の文脈と人脈。
+      - headline: 志望理由書添削の専属講師
+        detail: 書き手の中にある問いを引き出し、宣言文へ磨き上げる。
+      - headline: 完全1on1の伴走
+        detail: 集団授業ではなく、一人ひとりの探究テーマに寄り添う。
+      - headline: 各分野のプロフェッショナルが多数
+        detail: 関心領域に応じて、SFC内外のスペシャリストを個別マッチング。
+
+  - type: threeCards
+    section: 003 Support
+    title: 提供するサポート
+    cards:
+      - label: "STEP 01"
+        labelColor: in_progress
+        heading: 活動計画の壁打ち
+        body: |
+          志望大学に刺さる活動とは何か。
+          興味と経験を起点に、説得力ある計画を設計。
+      - label: "STEP 02"
+        labelColor: in_progress
+        heading: 志望理由書の添削
+        body: |
+          論理構造と表現を磨く。
+          専属の添削講師が一文一文に向き合う。
+      - label: "STEP 03"
+        labelColor: in_progress
+        heading: 面接対策
+        body: |
+          問われるのは「知識」ではなく「思考のプロセス」。
+          模擬面接で実践的に準備する。
+
+  - type: bigNumber
+    section: 004 Result
+    title: これまでの実績
+    prefix: ""
+    value: "100"
+    suffix: "%"
+    caption: 慶應SFC総合型選抜 合格率（4名中4名）
+    footnote: 2025年度実績。受講生本人の許諾を得た上で公開。
+
+  - type: timeline
+    section: 005 Process
+    title: 入塾から合格までの流れ
+    nodes:
+      - label: STEP 01
+        heading: 初回面談（無料）
+        body: ヒアリングと相性確認。合格までのロードマップを提示。
+      - label: STEP 02
+        heading: 月額契約
+        body: 月1回 or 月2回コースから選択。いつでも解約可能。
+      - label: STEP 03
+        heading: 活動計画→志望理由書
+        body: 講師2名体制で、計画立案から書類完成まで伴走。
+      - label: STEP 04
+        heading: 出願→面接対策→合格
+        body: 模擬面接で本番に備える。出願期は週次で密に伴走。
+
+  - type: marketSize
+    section: 006 Pricing
+    title: 料金プラン
+    segments:
+      - side: Trial
+        name: 初回面談
+        value: "0"
+        suffix: 円
+        caption: ヒアリングと相性確認のみ。完全無料。
+      - side: Standard
+        name: 月2回コース
+        value: "20,000"
+        suffix: 円/月
+        caption: 月2回×1時間の1on1面談＋全サポート。開塾キャンペーン適用価格。
+      - side: Light
+        name: 月1回コース
+        value: "15,000"
+        suffix: 円/月
+        caption: 月1回×1時間の1on1面談。自分のペース重視向け。
+    footnote: 通常料金は月2回30,000円・月1回20,000円。2026年5月末までの入塾でキャンペーン価格が在籍中ずっと適用。
+
+  - type: closing
+    message: 最初のEpochを、ここで刻む。
+    cta: sfc-support.koyatani.com / 初回面談は無料です

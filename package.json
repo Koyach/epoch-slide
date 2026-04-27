@@ -1,0 +1,14 @@
+{
+  "name": "epoch-slide",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Epoch塾 brand-compliant PPTX generator (white + blue, Klee One)",
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "pptxgenjs": "^3.12.0"
+  }
+}
