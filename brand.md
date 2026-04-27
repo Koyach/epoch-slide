@@ -84,11 +84,14 @@ Epoch塾の社外向け資料（保護者向け説明会、塾生向けガイダ
 
 ### 固定要素（全スライド共通）
 
-- **左上**：セクションラベル `· SECTION NAME`（IBM Plex Mono, GRAY, 11pt）
-- **上部に細い帯**：BLUE_SOFT の高さ 4pt 帯を上端から 0.6inch 下に配置（控えめなブランド表現）
-- **下中央**：ロゴ画像 `assets/logo.png`（幅 約1.2inch、INK or BLUE）
-- **左下**：`© 2026 EPOCH JUKU`（IBM Plex Mono, GRAY, 9pt）
-- **右下**：ページ番号（IBM Plex Mono, INK, 9pt）
+参考デザイン：`assets/references/blue-sky-eikaiwa-reference.pdf`
+
+- **外周にグラデーション波形装飾**：左下にメインの青〜ターコイズの重ねellipse、右上にライト帯
+- **内側に白いコンテンツ板**（パネル）：細いINK罫線で囲った白い領域。ここにすべてのコンテンツを配置
+- **右上**：ロゴ＋ブランド名（パネル右上、幅 約1.6inch）
+- **左下**：セクション番号 + タイトル（例：`01 特徴と選ばれる理由`）。Klee One, INK, 11pt
+- **右下（パネル外側）**：ページ番号（IBM Plex Mono, GRAY, 9pt）
+- **左下（パネル外側）**：`© 2026 EPOCH JUKU`（IBM Plex Mono, GRAY, 7pt）
 - **クロスヘア装飾は採用しない**（明るく軽やかな印象を維持するため、あえて廃止）
 
 ### ロゴ素材

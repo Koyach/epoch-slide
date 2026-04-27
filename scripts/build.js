@@ -26,6 +26,12 @@ import { renderTimeline } from "../components/timeline.js";
 import { renderStatusGrid } from "../components/statusGrid.js";
 import { renderTeam } from "../components/team.js";
 import { renderClosing } from "../components/closing.js";
+import { renderIndexPage } from "../components/indexPage.js";
+import { renderCircles3 } from "../components/circles3.js";
+import { renderTestimonials } from "../components/testimonials.js";
+import { renderProcessSteps } from "../components/processSteps.js";
+import { renderDonutChart } from "../components/donutChart.js";
+import { renderPricingTable } from "../components/pricingTable.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -34,13 +40,19 @@ const ROOT = path.resolve(__dirname, "..");
 const RENDERERS = {
   cover: renderCover,
   sectionDivider: renderSectionDivider,
+  indexPage: renderIndexPage,
   bullets: renderBullets,
   twoColumn: renderTwoColumn,
   threeCards: renderThreeCards,
+  circles3: renderCircles3,
+  testimonials: renderTestimonials,
+  processSteps: renderProcessSteps,
   marketSize: renderMarketSize,
   bigNumber: renderBigNumber,
+  donutChart: renderDonutChart,
   timeline: renderTimeline,
   statusGrid: renderStatusGrid,
+  pricingTable: renderPricingTable,
   team: renderTeam,
   closing: renderClosing,
 };

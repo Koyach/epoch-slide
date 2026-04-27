@@ -10,11 +10,87 @@ slides:
     subtitle: 最初のEpochを、ここで刻む。
     date: 2026-05-15
 
-  - type: sectionDivider
-    section: 001 Why Epoch
-    number: "01"
-    title: なぜEpoch塾か
-    caption: 合格をゴールにしない、総合型選抜の専門塾
+  - type: indexPage
+    section: 目次
+    sectionNumber: "00"
+    items:
+      - { number: "01", title: "Epoch塾の特徴" }
+      - { number: "02", title: "受講生の声" }
+      - { number: "03", title: "受講満足度" }
+      - { number: "04", title: "お申し込みの流れ" }
+      - { number: "05", title: "料金プラン" }
+      - { number: "06", title: "お問い合わせ先" }
+
+  - type: circles3
+    section: Epoch塾の特徴
+    sectionNumber: "01"
+    title: 選ばれる3つの理由
+    items:
+      - keyword: "1on1"
+        heading: 完全個別指導
+        detail: 集団授業ではなく、一人ひとりの探究テーマに伴走。
+      - keyword: "100%"
+        heading: 慶應SFC合格率
+        detail: これまで4名中4名が合格。
+      - keyword: "2名体制"
+        heading: 専門講師
+        detail: 活動計画と志望理由書を分業で深く支える。
+
+  - type: testimonials
+    section: 受講生の声
+    sectionNumber: "02"
+    title: 受講生の声
+    items:
+      - headline: 本気で向き合ってくれた
+        body: 高3の5月にお会いし、優しさもありながら厳しく本音で言ってくださり、その後自ら行動を起こせました。
+        name: N.Y さん
+        result: SFC 合格
+      - headline: 自分の軸が見えた
+        body: 自分の軸とSFCで求められる軸の違いを認識でき、面談の練習になりました。
+        name: A.M さん
+        result: SFC 合格
+      - headline: 先輩との繋がりが財産
+        body: SFCにいるアツい先輩と繋いでもらい、たくさんの刺激を得ることができました。
+        name: S.H さん
+        result: SFC 合格
+
+  - type: donutChart
+    section: 受講満足度
+    sectionNumber: "03"
+    title: 受講生満足度
+    segments:
+      - { label: 大満足, value: 60 }
+      - { label: 満足, value: 20 }
+      - { label: ほぼ満足, value: 10 }
+      - { label: 普通, value: 7 }
+      - { label: 不満, value: 3 }
+    headline: 8割以上が「満足」と回答しています
+    note: 2026年4月時点。受講生・保護者アンケート集計。
+
+  - type: processSteps
+    section: お申し込みの流れ
+    sectionNumber: "04"
+    title: お申し込みの流れ
+    items:
+      - heading: ウェブから問い合わせ
+        body: 当塾のウェブサイトにアクセスし、申込フォームを入力して送信。
+      - heading: 電話・メール
+        body: お電話またはメールでもお問い合わせ・申込手続きが可能。
+      - heading: 初回面談
+        body: 無料の初回面談で相性確認＋合格までのロードマップを提示。
+
+  - type: pricingTable
+    section: 料金プラン
+    sectionNumber: "05"
+    title: お支払いについて
+    plans:
+      - { name: 月2回コース, color: blue }
+      - { name: 月1回コース, color: soft }
+      - { name: 追加面談, color: deep }
+    rows:
+      - { label: 通常価格, values: ["30,000円/月", "20,000円/月", "10,000円/回"] }
+      - { label: キャンペーン価格, values: ["20,000円/月", "15,000円/月", "10,000円/回"] }
+      - { label: 含まれるサポート, values: ["全サポート", "面談のみ", "追加分のみ"] }
 
   - type: twoColumn
     section: 001 Why Epoch
